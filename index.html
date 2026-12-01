@@ -3,169 +3,182 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Han Kalguksu 한칼국수 — Handmade knife-cut noodles in North York</title>
+  <title>Han Kalguksu 한칼국수 | Knife-cut noodles in North York</title>
   <meta name="description" content="Handmade knife-cut noodles, king-size dumplings and house kimchi on Yonge Street in North York, Toronto. Open daily 11:30 am to 9:30 pm.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gothic+A1:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Gothic+A1:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <header class="topbar">
-    <a class="topbar__name" href="#top">한칼국수</a>
-    <nav class="topbar__nav" aria-label="Main">
+  <header class="nav">
+    <a class="nav__brand" href="#top" aria-label="Han Kalguksu, back to top">
+      <span lang="ko">한칼국수</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#story">Our noodles</a>
       <a href="#menu">Menu</a>
       <a href="#visit">Visit</a>
-      <a class="topbar__call" href="tel:+14169002132">Call 416-900-2132</a>
     </nav>
+    <a class="nav__call" href="tel:+14169002132">416-900-2132</a>
   </header>
 
   <main id="top">
 
+    <!-- Hero -->
     <section class="hero" aria-labelledby="hero-title">
-      <svg class="hero__strands" viewBox="0 0 1200 520" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M-20 70 C 200 40, 380 110, 600 80 S 1000 40, 1220 90" />
-        <path d="M-20 130 C 220 160, 420 100, 640 140 S 980 170, 1220 130" />
-        <path d="M-20 200 C 180 180, 400 240, 620 205 S 1020 185, 1220 225" />
-        <path d="M-20 270 C 240 300, 440 245, 660 280 S 960 310, 1220 265" />
-        <path d="M-20 340 C 200 320, 380 375, 600 345 S 1000 320, 1220 360" />
-        <path d="M-20 410 C 220 440, 420 385, 640 420 S 980 445, 1220 405" />
-        <path d="M-20 480 C 180 460, 400 510, 620 480 S 1020 465, 1220 495" />
-      </svg>
+      <img class="hero__img"
+           src="https://images.unsplash.com/photo-1504669221159-56caf7b07f57?w=2000&q=75&auto=format&fit=crop"
+           alt="A dark bowl of noodle soup with dumplings and green onion">
+      <div class="hero__shade" aria-hidden="true"></div>
 
-      <div class="hero__inner">
-        <h1 id="hero-title" class="hero__title">
-          <span class="hero__ko" lang="ko">한칼국수</span>
-          <span class="hero__en">Han Kalguksu</span>
-        </h1>
-        <p class="hero__lede">Handmade knife-cut noodles in warm, comforting broth. With king-size dumplings and our own kimchi on the side.</p>
+      <div class="hero__content">
+        <p class="hero__place">Yonge Street, North York</p>
+        <h1 id="hero-title" class="hero__title">Knife-cut noodles, made by hand.</h1>
+        <p class="hero__lede">A warm bowl of kalguksu, king-size dumplings and our own kimchi. Open every day.</p>
         <div class="hero__actions">
-          <a class="btn btn--solid" href="#menu">See the menu</a>
-          <a class="btn btn--line" href="https://www.google.com/maps/dir/?api=1&destination=5451+Yonge+St,+North+York,+ON+M2N+5S1" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn--brass" href="#menu">See the menu</a>
+          <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&destination=5451+Yonge+St,+North+York,+ON+M2N+5S1" target="_blank" rel="noopener">Get directions</a>
         </div>
       </div>
 
-      <dl class="hero__facts">
-        <div>
-          <dt>Open every day</dt>
-          <dd>11:30 am – 9:30 pm</dd>
-        </div>
-        <div>
-          <dt>Find us</dt>
-          <dd>5451 Yonge St, North York</dd>
-        </div>
-        <div>
-          <dt>Call</dt>
-          <dd><a href="tel:+14169002132">416-900-2132</a></dd>
-        </div>
-      </dl>
+      <p class="hero__sign" lang="ko" aria-hidden="true">
+        <span>한</span><span>칼</span><span>국</span><span>수</span>
+      </p>
     </section>
 
+    <!-- Quick info -->
+    <section class="info" aria-label="Hours, address and phone">
+      <div class="info__item">
+        <h2 class="info__label">Hours</h2>
+        <p>Every day, 11:30 am – 9:30 pm</p>
+      </div>
+      <div class="info__item">
+        <h2 class="info__label">Address</h2>
+        <p>5451 Yonge St, North York</p>
+      </div>
+      <div class="info__item">
+        <h2 class="info__label">Phone</h2>
+        <p><a href="tel:+14169002132">416-900-2132</a></p>
+      </div>
+    </section>
+
+    <!-- Story -->
+    <section class="story" id="story" aria-labelledby="story-title">
+      <figure class="story__photo">
+        <img src="https://images.unsplash.com/photo-1454334281609-87a89762912c?w=1400&q=75&auto=format&fit=crop"
+             alt="Thick noodles lifted from a black bowl with chopsticks" loading="lazy">
+      </figure>
+      <div class="story__text">
+        <p class="story__ko" lang="ko">칼국수</p>
+        <h2 id="story-title" class="story__title">Kal means knife.</h2>
+        <p>Kalguksu gets its name from the way it is made. The dough is rolled out flat and cut into noodles with a knife, so every strand is a little different.</p>
+        <p>That is why the noodles feel soft and chewy at the same time, and why they hold onto the broth. It is the dish Koreans reach for on a cold day, and the one we built this kitchen around.</p>
+      </div>
+    </section>
+
+    <!-- Menu -->
     <section class="menu" id="menu" aria-labelledby="menu-title">
-      <div class="menu__head">
-        <h2 id="menu-title" class="section-title"><span lang="ko">차림표</span> Menu</h2>
+      <header class="menu__header">
+        <h2 id="menu-title" class="section-title">Menu <span lang="ko">차림표</span></h2>
         <p class="menu__note">Prices are listed in the restaurant. Ask your server about today's specials.</p>
+      </header>
+
+      <div class="menu__block">
+        <figure class="menu__photo">
+          <img src="https://images.unsplash.com/photo-1673258551460-268b47871a32?w=1200&q=75&auto=format&fit=crop"
+               alt="A bowl of noodles topped with sliced beef, egg and greens" loading="lazy">
+        </figure>
+        <div class="menu__list">
+          <h3 class="menu__group">Noodles <span lang="ko">칼국수</span></h3>
+          <ul class="dishes">
+            <li class="dish">
+              <p class="dish__name"><span lang="ko">한칼국수</span> Han Kalguksu</p>
+              <p class="dish__desc">The house bowl. Hand-cut noodles in a clear, savoury broth.</p>
+            </li>
+            <li class="dish">
+              <p class="dish__name"><span lang="ko">소고기 칼국수</span> Beef Kalguksu</p>
+              <p class="dish__desc">Light, rich beef broth with tender sliced beef.</p>
+            </li>
+            <li class="dish">
+              <p class="dish__name"><span lang="ko">짬뽕 칼국수</span> Jjamppong Kalguksu</p>
+              <p class="dish__desc">Spicy seafood broth with a smoky chili kick.</p>
+            </li>
+            <li class="dish">
+              <p class="dish__name"><span lang="ko">비빔 칼국수</span> Bibim Kalguksu</p>
+              <p class="dish__desc">Noodles tossed in sweet and spicy gochujang sauce.</p>
+            </li>
+          </ul>
+        </div>
       </div>
 
-      <div class="menu__group">
-        <h3 class="menu__group-title"><span lang="ko">칼국수</span> Knife-cut noodles</h3>
-        <ul class="dishes">
-          <li class="dish dish--feature">
-            <p class="dish__ko" lang="ko">한칼국수</p>
-            <p class="dish__en">Han Kalguksu</p>
-            <p class="dish__desc">The house bowl. Hand-cut noodles in clear, savoury broth with zucchini, seaweed and egg.</p>
-          </li>
-          <li class="dish">
-            <p class="dish__ko" lang="ko">소고기 칼국수</p>
-            <p class="dish__en">Beef Kalguksu</p>
-            <p class="dish__desc">Light, rich beef broth with tender sliced beef. Best eaten with a bite of kimchi.</p>
-          </li>
-          <li class="dish">
-            <p class="dish__ko" lang="ko">짬뽕 칼국수</p>
-            <p class="dish__en">Jjamppong Kalguksu</p>
-            <p class="dish__desc">Spicy seafood and vegetable broth with a smoky chili kick.</p>
-          </li>
-          <li class="dish">
-            <p class="dish__ko" lang="ko">비빔 칼국수</p>
-            <p class="dish__en">Bibim Kalguksu</p>
-            <p class="dish__desc">Chilled noodles tossed in sweet and spicy gochujang sauce with fresh vegetables.</p>
-          </li>
-        </ul>
+      <div class="menu__block menu__block--flip">
+        <figure class="menu__photo">
+          <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=1200&q=75&auto=format&fit=crop"
+               alt="Steamed dumplings in a dark steamer" loading="lazy">
+        </figure>
+        <div class="menu__list">
+          <h3 class="menu__group">Dumplings &amp; sharing <span lang="ko">만두와 곁들임</span></h3>
+          <ul class="dishes">
+            <li class="dish">
+              <p class="dish__name"><span lang="ko">왕만두</span> King-size Dumplings</p>
+              <p class="dish__desc">Big, steamed and generously filled. Dip them in the house sauce.</p>
+            </li>
+            <li class="dish">
+              <p class="dish__name"><span lang="ko">만둣국</span> Mandu Soup</p>
+              <p class="dish__desc">Our dumplings simmered in warm broth.</p>
+            </li>
+            <li class="dish">
+              <p class="dish__name"><span lang="ko">감자전</span> Potato Pancake</p>
+              <p class="dish__desc">Crisp outside, chewy inside.</p>
+            </li>
+            <li class="dish">
+              <p class="dish__name"><span lang="ko">돈까스</span> Pork Katsu</p>
+              <p class="dish__desc">A big, crunchy cutlet made for sharing.</p>
+            </li>
+            <li class="dish">
+              <p class="dish__name"><span lang="ko">떡국</span> Rice Cake Soup</p>
+              <p class="dish__desc">Sliced rice cakes in warm broth.</p>
+            </li>
+          </ul>
+        </div>
       </div>
-
-      <div class="menu__group">
-        <h3 class="menu__group-title"><span lang="ko">만두</span> Dumplings</h3>
-        <ul class="dishes">
-          <li class="dish dish--feature">
-            <p class="dish__ko" lang="ko">왕만두</p>
-            <p class="dish__en">King-size Dumplings</p>
-            <p class="dish__desc">Steamed and packed with pork and vegetables. Dip them in the house sauce.</p>
-          </li>
-          <li class="dish">
-            <p class="dish__ko" lang="ko">소고기 만둣국</p>
-            <p class="dish__en">Beef Mandu Soup</p>
-            <p class="dish__desc">Our dumplings simmered in beef broth.</p>
-          </li>
-        </ul>
-      </div>
-
-      <div class="menu__group">
-        <h3 class="menu__group-title"><span lang="ko">곁들임</span> To share</h3>
-        <ul class="dishes">
-          <li class="dish">
-            <p class="dish__ko" lang="ko">감자전</p>
-            <p class="dish__en">Potato Pancake</p>
-            <p class="dish__desc">Grated potato pan-fried until crisp outside and chewy inside.</p>
-          </li>
-          <li class="dish">
-            <p class="dish__ko" lang="ko">돈까스</p>
-            <p class="dish__en">Pork Katsu</p>
-            <p class="dish__desc">A big, crunchy cutlet. Easily shared at the table.</p>
-          </li>
-          <li class="dish">
-            <p class="dish__ko" lang="ko">떡국</p>
-            <p class="dish__en">Rice Cake Soup</p>
-            <p class="dish__desc">Sliced rice cakes in warm broth with egg and seaweed.</p>
-          </li>
-        </ul>
-      </div>
-
-      <aside class="kimchi" aria-label="About our kimchi">
-        <p class="kimchi__ko" lang="ko">김치</p>
-        <p class="kimchi__text">Every bowl comes with our kimchi, made in the kitchen. Guests come back for it as much as the noodles.</p>
-      </aside>
     </section>
 
+    <!-- Kimchi -->
+    <section class="kimchi" aria-labelledby="kimchi-title">
+      <div class="kimchi__text">
+        <p class="kimchi__ko" lang="ko">김치</p>
+        <h2 id="kimchi-title" class="kimchi__title">The kimchi people come back for.</h2>
+        <p>Made in our kitchen and served with every bowl. Crisp, spicy and the best partner for a hot bowl of noodles.</p>
+      </div>
+      <figure class="kimchi__photo">
+        <img src="https://images.unsplash.com/photo-1698489857683-0d30f7f046f7?w=1200&q=75&auto=format&fit=crop"
+             alt="A bowl of red napa cabbage kimchi with sesame seeds" loading="lazy">
+      </figure>
+    </section>
+
+    <!-- Visit -->
     <section class="visit" id="visit" aria-labelledby="visit-title">
-      <div class="visit__info">
-        <h2 id="visit-title" class="section-title"><span lang="ko">오시는 길</span> Visit</h2>
+      <div class="visit__text">
+        <h2 id="visit-title" class="section-title">Visit <span lang="ko">오시는 길</span></h2>
         <address class="visit__address">
           5451 Yonge St<br>
           North York, ON M2N 5S1
         </address>
 
-        <table class="hours">
-          <caption>Opening hours</caption>
-          <tbody>
-            <tr><th scope="row">Monday</th><td>11:30 am – 9:30 pm</td></tr>
-            <tr><th scope="row">Tuesday</th><td>11:30 am – 9:30 pm</td></tr>
-            <tr><th scope="row">Wednesday</th><td>11:30 am – 9:30 pm</td></tr>
-            <tr><th scope="row">Thursday</th><td>11:30 am – 9:30 pm</td></tr>
-            <tr><th scope="row">Friday</th><td>11:30 am – 9:30 pm</td></tr>
-            <tr><th scope="row">Saturday</th><td>11:30 am – 9:30 pm</td></tr>
-            <tr><th scope="row">Sunday</th><td>11:30 am – 9:30 pm</td></tr>
-          </tbody>
-        </table>
+        <dl class="hours">
+          <div><dt>Monday to Sunday</dt><dd>11:30 am – 9:30 pm</dd></div>
+        </dl>
 
-        <p class="visit__tip">It gets busy at lunch and dinner. Call ahead for larger groups.</p>
+        <p class="visit__tip">Lunch and dinner get busy. Call ahead if you're coming with a big group.</p>
 
         <div class="hero__actions">
-          <a class="btn btn--solid" href="tel:+14169002132">Call 416-900-2132</a>
-          <a class="btn btn--line" href="https://www.google.com/maps/dir/?api=1&destination=5451+Yonge+St,+North+York,+ON+M2N+5S1" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn--brass" href="tel:+14169002132">Call 416-900-2132</a>
+          <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&destination=5451+Yonge+St,+North+York,+ON+M2N+5S1" target="_blank" rel="noopener">Get directions</a>
         </div>
       </div>
-
       <div class="visit__map">
         <iframe
           title="Map showing Han Kalguksu at 5451 Yonge St, North York"
@@ -178,9 +191,9 @@
   </main>
 
   <footer class="footer">
-    <p class="footer__name" lang="ko">한칼국수</p>
-    <p>5451 Yonge St, North York, ON M2N 5S1 &nbsp;|&nbsp; <a href="tel:+14169002132">416-900-2132</a></p>
-    <p class="footer__note">Practice website, not the restaurant's official site.</p>
+    <p class="footer__brand" lang="ko">한칼국수</p>
+    <p>5451 Yonge St, North York, ON M2N 5S1 <span class="footer__sep" aria-hidden="true">/</span> <a href="tel:+14169002132">416-900-2132</a></p>
+    <p class="footer__fine">Practice website, not the restaurant's official site. Photos are free stand-ins from Unsplash and do not show this restaurant's food.</p>
   </footer>
 
 </body>
